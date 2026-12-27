@@ -37,21 +37,7 @@ omarchy plugin add https://github.com/ryantzor/omarchy-liquid-workspaces --enabl
 - `colors.toml` - palette; Omarchy generates every app config from it
 - `backgrounds/1-tideseal.png` - 2256x1504 still wallpaper (last frame of the intro)
 - `backgrounds/intros/1-tideseal.mp4` - 12 s intro (24 fps), played at startup
-- `src/` - the script that builds the still and the intro
-  - `build.py` - fits the clip to the screen and bleeds the water into the seal
-  - `ink-motion.mp4`, `ink-end.webp` - source motion and final seal
 - `preview.png` - desktop screenshot (2256x1269) with btop, fastfetch and Neovim
-
-## Re-render
-
-Needs Python 3, numpy and ffmpeg.
-
-```bash
-cd src
-python3 build.py
-```
-
-`build.py` writes `tideseal.mp4` and `tideseal.png` next to itself.
 
 ## Credits and license
 
