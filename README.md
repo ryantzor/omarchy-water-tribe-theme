@@ -40,6 +40,7 @@ omarchy plugin add https://github.com/ryantzor/omarchy-liquid-workspaces --enabl
 - `src/` - the script that builds the still and the intro
   - `build.py` - fits the clip to the screen and bleeds the water into the seal
   - `ink-motion.mp4`, `ink-end.webp` - source motion and final seal
+- `preview.png` - desktop screenshot (2256x1269) with btop, fastfetch and Neovim
 
 ## Re-render
 
@@ -51,3 +52,9 @@ python3 build.py
 ```
 
 `build.py` writes `tideseal.mp4` and `tideseal.png` next to itself.
+
+## Credits and license
+
+All artwork here is original to this theme: the wave seal, the waterbender
+intro and the wallpaper were made for it, with no third-party images or
+footage. The theme is released under the MIT license; see `LICENSE`.
