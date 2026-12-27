@@ -1,9 +1,10 @@
 # Water Tribe
 
 A deep-ink Omarchy theme in the blue of the Water Tribe: a 12 second
-waterbending startup animation that ends on a wave seal, a dark navy palette
-with ice-white text and aqua accents, and room for the Liquid Workspaces
-waterbending desktop switcher on the bar.
+waterbending startup animation that ends on a wave seal, and a dark navy
+palette with ice-white text and aqua accents. Pair it with the **Liquid
+Workspaces** bar plugin for the waterbending desktop switcher from the
+showcase video.
 
 When the theme starts, a waterbender pulls a ribbon of water from the rain,
 coils it overhead into a whirlpool, and the ink bleeds out into a white wave
@@ -21,9 +22,15 @@ omarchy theme install https://github.com/ryantzor/omarchy-water-tribe-theme
 
 Or paste the URL into *Install > Theme* in the Omarchy menu.
 
-The desktop switcher in the showcase video is the companion
-**Liquid Workspaces** bar plugin, which turns the active workspace into the
-Water Tribe emblem and sends a ribbon of water across the bar when you switch.
+### Liquid Workspaces
+
+The desktop switcher in the showcase video is the companion **Liquid
+Workspaces** bar plugin, which turns the active workspace into the Water Tribe
+emblem and sends a ribbon of water across the bar when you switch.
+
+```bash
+omarchy plugin add https://github.com/ryantzor/omarchy-liquid-workspaces --enable
+```
 
 ## Layout
 
