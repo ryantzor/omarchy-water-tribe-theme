@@ -1,0 +1,32 @@
+# Water Tribe: deep ink navy, ice-white text, waterbending aqua
+mode = "dark"
+
+accent = "#43d4ff"
+selection = "#123a56"
+muted = "#527993"
+
+background = "#08131f"
+dark_background = "#050c14"
+darker_background = "#03080f"
+lighter_background = "#0e2236"
+
+foreground = "#dbeaf5"
+dark_foreground = "#7b98ad"
+light_foreground = "#c9dfec"
+bright_foreground = "#f2fbff"
+
+red = "#ff6170"
+yellow = "#ffd166"
+orange = "#ff9a4d"
+green = "#5fe3b0"
+cyan = "#4be0ff"
+blue = "#4ea8ff"
+magenta = "#c792ff"
+brown = "#b08a64"
+
+bright_red = "#ff8794"
+bright_yellow = "#ffe08a"
+bright_green = "#8af0cb"
+bright_cyan = "#8ae9ff"
+bright_blue = "#7fc0ff"
+bright_magenta = "#dcb4ff"
